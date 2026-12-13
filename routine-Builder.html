@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PureGlow - Routine Builder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html">PureGlow</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="skin-quiz.html">Skin Quiz</a>
+      <a href="routine-builder.html">Routine Builder</a>
+      <a href="products.html">All Products</a>
+      <a href="cleansers-toners.html">Cleansers & Toners</a>
+      <a href="serums.html">Serums</a>
+      <a href="moisturizers-spf.html">Moisturizers & SPF</a>
+      <a href="ingredients.html">Ingredients</a>
+      <a href="skin-concerns.html">Skin Concerns</a>
+      <a href="am-pm-guide.html">AM/PM Guide</a>
+      <a href="myths-facts.html">Myths vs Facts</a>
+      <a href="saved-routine.html">Saved Routine</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Custom Daily Routine Builder</h1>
+    <p>Select your steps for Morning (AM) and Night (PM). Your choices are saved in your browser.</p>
+
+    <form onsubmit="saveRoutine(event)">
+      <section class="card">
+        <h2>Morning (AM) Routine</h2>
+        <p><label>Cleanser:
+          <select id="am-cleanser">
+            <option>Cloud Foam Cleanser</option>
+            <option>Oat Milk Gentle Wash</option>
+            <option>No Morning Wash (Water Rinse)</option>
+          </select>
+        </label></p>
+
+        <p><label>Toner:
+          <select id="am-toner">
+            <option>Rosewater Calm Toner</option>
+            <option>Green Tea Balance Toner</option>
+            <option>Skip Toner</option>
+          </select>
+        </label></p>
+
+        <p><label>Serum:
+          <select id="am-serum">
+            <option>Dewy Glow Niacinamide Serum</option>
+            <option>Aqua Plump Hyaluronic Serum</option>
+            <option>Bright C Vitamin C Serum</option>
+          </select>
+        </label></p>
+
+        <p><label>Moisturizer:
+          <select id="am-moisturizer">
+            <option>Hydro Cloud Gel Cream</option>
+            <option>Ceramide Barrier Cream</option>
+          </select>
+        </label></p>
+
+        <p><label>Sunscreen (SPF):
+          <select id="am-spf">
+            <option>Daily Shield SPF 50</option>
+            <option>Invisible Dew SPF 50</option>
+          </select>
+        </label></p>
+      </section>
+
+      <section class="card">
+        <h2>Evening (PM) Routine</h2>
+        <p><label>Cleanser:
+          <select id="pm-cleanser">
+            <option>Cloud Foam Cleanser</option>
+            <option>Oat Milk Gentle Wash</option>
+          </select>
+        </label></p>
+
+        <p><label>Toner:
+          <select id="pm-toner">
+            <option>Rosewater Calm Toner</option>
+            <option>Green Tea Balance Toner</option>
+            <option>Skip Toner</option>
+          </select>
+        </label></p>
+
+        <p><label>Serum:
+          <select id="pm-serum">
+            <option>Clear Pore Salicylic Serum</option>
+            <option>Aqua Plump Hyaluronic Serum</option>
+            <option>Dewy Glow Niacinamide Serum</option>
+          </select>
+        </label></p>
+
+        <p><label>Moisturizer:
+          <select id="pm-moisturizer">
+            <option>Ceramide Barrier Cream</option>
+            <option>Hydro Cloud Gel Cream</option>
+          </select>
+        </label></p>
+      </section>
+
+      <button type="submit" class="btn">Save Routine</button>
+    </form>
+
+    <div id="saved-routine-output" class="result-box"></div>
+  </main>
+
+  <footer>
+    <p>PureGlow Skincare Hub © 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
