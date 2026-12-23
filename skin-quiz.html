@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PureGlow - Skin Type Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html">PureGlow</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="skin-quiz.html">Skin Quiz</a>
+      <a href="routine-builder.html">Routine Builder</a>
+      <a href="products.html">All Products</a>
+      <a href="cleansers-toners.html">Cleansers & Toners</a>
+      <a href="serums.html">Serums</a>
+      <a href="moisturizers-spf.html">Moisturizers & SPF</a>
+      <a href="ingredients.html">Ingredients</a>
+      <a href="skin-concerns.html">Skin Concerns</a>
+      <a href="am-pm-guide.html">AM/PM Guide</a>
+      <a href="myths-facts.html">Myths vs Facts</a>
+      <a href="saved-routine.html">Saved Routine</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Interactive Skin Type Quiz</h1>
+    <p>Answer these 6 quick questions to check your skin's oiliness, hydration, and sensitivity.</p>
+
+    <form onsubmit="calculateSkinType(event)">
+      <div class="question-box">
+        <h3>1. How does your skin feel by midday without moisturizer?</h3>
+        <label><input type="radio" name="q1" value="oily"> Shiny all over</label>
+        <label><input type="radio" name="q1" value="dry"> Tight, rough, or flaky</label>
+        <label><input type="radio" name="q1" value="combination"> Oily in T-zone, normal/dry on cheeks</label>
+        <label><input type="radio" name="q1" value="sensitive"> Red, itchy, or irritated</label>
+      </div>
+
+      <div class="question-box">
+        <h3>2. How do your pores usually look?</h3>
+        <label><input type="radio" name="q2" value="oily"> Noticeable and open across the face</label>
+        <label><input type="radio" name="q2" value="dry"> Very small or barely visible</label>
+        <label><input type="radio" name="q2" value="combination"> Larger on nose/forehead, small on cheeks</label>
+        <label><input type="radio" name="q2" value="sensitive"> Normal, but prone to redness</label>
+      </div>
+
+      <div class="question-box">
+        <h3>3. How does your skin react to new skincare products?</h3>
+        <label><input type="radio" name="q3" value="oily"> Rarely stings, sometimes breaks out</label>
+        <label><input type="radio" name="q3" value="dry"> Absorbs quickly, can feel tight</label>
+        <label><input type="radio" name="q3" value="combination"> Mostly fine, depends on the area</label>
+        <label><input type="radio" name="q3" value="sensitive"> Often stings, turns red, or tingles</label>
+      </div>
+
+      <div class="question-box">
+        <h3>4. How does your skin feel right after washing with water?</h3>
+        <label><input type="radio" name="q4" value="oily"> Fresh or slightly oily again soon</label>
+        <label><input type="radio" name="q4" value="dry"> Very dry and tight</label>
+        <label><input type="radio" name="q4" value="combination"> Comfortable in some spots, dry in others</label>
+        <label><input type="radio" name="q4" value="sensitive"> Flushed or uncomfortable</label>
+      </div>
+
+      <div class="question-box">
+        <h3>5. What happens in dry or cold weather?</h3>
+        <label><input type="radio" name="q5" value="oily"> Still produces oil, maybe less shine</label>
+        <label><input type="radio" name="q5" value="dry"> Gets flaky or extra dry</label>
+        <label><input type="radio" name="q5" value="combination"> Cheeks get dry while nose stays normal</label>
+        <label><input type="radio" name="q5" value="sensitive"> Easily chapped or irritated</label>
+      </div>
+
+      <div class="question-box">
+        <h3>6. What is your biggest daily skin goal?</h3>
+        <label><input type="radio" name="q6" value="oily"> Controlling excess oil and shine</label>
+        <label><input type="radio" name="q6" value="dry"> Deep moisture and softness</label>
+        <label><input type="radio" name="q6" value="combination"> Balanced hydration everywhere</label>
+        <label><input type="radio" name="q6" value="sensitive"> Calm, soothing, gentle care</label>
+      </div>
+
+      <button type="submit" class="btn">See My Skin Type</button>
+    </form>
+
+    <div id="quiz-result" class="result-box">
+      <p>Your quiz result will appear here.</p>
+    </div>
+  </main>
+
+  <footer>
+    <p>PureGlow Skincare Hub © 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
